@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Last Ferry Bell — a point-and-click mystery</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #10131f radial-gradient(1200px 700px at 50% 30%, #232a44 0%, #10131f 70%);
+    display: flex; align-items: center; justify-content: center;
+    font-family: Georgia, "Times New Roman", serif; color: #e8ddc4;
+  }
+  #frame { text-align: center; }
+  canvas {
+    width: min(1280px, 100vw); height: auto; display: block; box-sizing: border-box;
+    border: 3px solid #6b5322; border-radius: 10px;
+    box-shadow: 0 24px 70px rgba(0,0,0,.65), 0 0 0 6px #1b1f30;
+    cursor: pointer; background: #1a2033;
+  }
+  #hint { margin-top: 10px; font-size: 14px; letter-spacing: .04em; color: #b9ab87; }
+  #hint b { color: #e8ddc4; }
+</style>
+</head>
+<body>
+<div id="frame">
+  <canvas id="game" width="1280" height="720" aria-label="The Last Ferry Bell point and click game"></canvas>
+  <div id="hint"><b>Click</b> a hotspot to walk there and use it &nbsp;·&nbsp; <b>Right-click</b> or <b>L</b> to look &nbsp;·&nbsp; <b>T</b> talk &nbsp;·&nbsp; click an inventory item, then a hotspot, to use it there</div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
